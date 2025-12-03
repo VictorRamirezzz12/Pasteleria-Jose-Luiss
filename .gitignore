@@ -33,6 +33,11 @@ desktop.ini
 *.temp
 .cache/
 
+# Archivos del sistema y herramientas
+.bash_history
+.codeium/
+.cache/
+
 # Base de datos
 *.sql
 *.db
